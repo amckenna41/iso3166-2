@@ -5376,7 +5376,7 @@
     "BH": {
         "BH-13": {
             "name": "Al ‘Āşimah",
-            "localOtherName": "المحرق (ara), Al Manāmah (ara), Muḥāfaẓat al-ʿĀṣimah (ara), Capital Governorate (eng)",
+            "localOtherName": "العاصمة (ara), Al Manāmah (ara), Muḥāfaẓat al-ʿĀṣimah (ara), Capital Governorate (eng)",
             "type": "Governorate",
             "parentCode": null,
             "flag": "https://raw.githubusercontent.com/amckenna41/iso3166-flags/main/iso3166-2-flags/BH/BH-13.svg",
@@ -5395,7 +5395,7 @@
         },
         "BH-14": {
             "name": "Al Janūbīyah",
-            "localOtherName": "العاصمة (ara), Al-Muḥāfaẓat al-Janūbīyah (ara), Southern Governorate (eng)",
+            "localOtherName": "الجنوبية (ara), Al-Muḥāfaẓat al-Janūbīyah (ara), Southern Governorate (eng)",
             "type": "Governorate",
             "parentCode": null,
             "flag": "https://raw.githubusercontent.com/amckenna41/iso3166-flags/main/iso3166-2-flags/BH/BH-14.svg",
@@ -5407,7 +5407,7 @@
         },
         "BH-15": {
             "name": "Al Muḩarraq",
-            "localOtherName": "الجنوبية (ara), Muḥāfaẓat al-Muḥarraq (ara), Muharraq Governorate (eng)",
+            "localOtherName": "المحرق (ara), Muḥāfaẓat al-Muḥarraq (ara), Muharraq Governorate (eng)",
             "type": "Governorate",
             "parentCode": null,
             "flag": "https://raw.githubusercontent.com/amckenna41/iso3166-flags/main/iso3166-2-flags/BH/BH-15.svg",
