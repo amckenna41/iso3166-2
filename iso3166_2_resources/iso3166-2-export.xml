@@ -5377,7 +5377,7 @@
 <BH type="dict">
     <BH-13 type="dict">
       <name type="str">Al ‘Āşimah</name>
-    <localOtherName type="str">المحرق (ara), Al Manāmah (ara), Muḥāfaẓat al-ʿĀṣimah (ara), Capital Governorate (eng)</localOtherName>
+    <localOtherName type="str">العاصمة (ara), Al Manāmah (ara), Muḥāfaẓat al-ʿĀṣimah (ara), Capital Governorate (eng)</localOtherName>
     <type type="str">Governorate</type>
     <parentCode type="null" />
     <flag type="str">https://raw.githubusercontent.com/amckenna41/iso3166-flags/main/iso3166-2-flags/BH/BH-13.svg</flag>
@@ -5396,7 +5396,7 @@
     </BH-13>
   <BH-14 type="dict">
       <name type="str">Al Janūbīyah</name>
-    <localOtherName type="str">العاصمة (ara), Al-Muḥāfaẓat al-Janūbīyah (ara), Southern Governorate (eng)</localOtherName>
+    <localOtherName type="str">الجنوبية (ara), Al-Muḥāfaẓat al-Janūbīyah (ara), Southern Governorate (eng)</localOtherName>
     <type type="str">Governorate</type>
     <parentCode type="null" />
     <flag type="str">https://raw.githubusercontent.com/amckenna41/iso3166-flags/main/iso3166-2-flags/BH/BH-14.svg</flag>
@@ -5408,7 +5408,7 @@
     </BH-14>
   <BH-15 type="dict">
       <name type="str">Al Muḩarraq</name>
-    <localOtherName type="str">الجنوبية (ara), Muḥāfaẓat al-Muḥarraq (ara), Muharraq Governorate (eng)</localOtherName>
+    <localOtherName type="str">المحرق (ara), Muḥāfaẓat al-Muḥarraq (ara), Muharraq Governorate (eng)</localOtherName>
     <type type="str">Governorate</type>
     <parentCode type="null" />
     <flag type="str">https://raw.githubusercontent.com/amckenna41/iso3166-flags/main/iso3166-2-flags/BH/BH-15.svg</flag>
